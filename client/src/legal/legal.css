@@ -1,0 +1,127 @@
+.lg {
+  min-height: 100vh;
+  background: var(--bg, #0B0B0C);
+  color: var(--text, #EFECE6);
+}
+.lg-top {
+  max-width: 46rem; margin: 0 auto;
+  padding: 1.6rem 1.25rem 0;
+}
+.lg-home {
+  display: inline-flex; align-items: center; gap: 0.55rem;
+  color: var(--text, #EFECE6); text-decoration: none;
+  font-size: 0.8rem; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase;
+}
+@media (hover: hover) { .lg-home:hover { color: var(--accent-2, #F08A5D); } }
+
+.lg-doc {
+  max-width: 46rem; margin: 0 auto;
+  padding: clamp(2rem, 6vw, 3.6rem) 1.25rem 3rem;
+  font-size: 1rem; line-height: 1.72;
+}
+.lg-eyebrow {
+  margin: 0 0 0.6rem;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--accent-2, #F08A5D);
+}
+.lg-doc h1 {
+  font-family: 'Archivo', system-ui, sans-serif;
+  font-size: clamp(2rem, 6vw, 2.8rem); font-weight: 650;
+  letter-spacing: -0.025em; line-height: 1.08; margin: 0 0 0.7rem;
+}
+.lg-meta { margin: 0 0 2.2rem; color: var(--text-faint, #8E8A83); font-size: 0.88rem; }
+
+.lg-toc {
+  margin: 0 0 2.6rem; padding: 1.1rem 1.25rem;
+  border: 1px solid var(--line, #26262A); border-radius: 6px;
+}
+.lg-toc ol {
+  margin: 0; padding-left: 1.2rem;
+  columns: 2; column-gap: 2rem;
+  font-size: 0.9rem; line-height: 1.9;
+}
+.lg-toc a { color: var(--text-soft, #B9B5AE); text-decoration: none; }
+@media (hover: hover) { .lg-toc a:hover { color: var(--text, #EFECE6); text-decoration: underline; } }
+
+.lg-doc section { scroll-margin-top: 1.5rem; }
+.lg-doc h2 {
+  font-family: 'Archivo', system-ui, sans-serif;
+  font-size: 1.3rem; font-weight: 620; letter-spacing: -0.015em;
+  margin: 2.6rem 0 0.8rem; padding-top: 1.4rem;
+  border-top: 1px solid var(--line, #26262A);
+}
+.lg-doc h3 { font-size: 1rem; font-weight: 620; margin: 1.5rem 0 0.4rem; }
+.lg-doc p { margin: 0 0 1rem; color: var(--text-soft, #CFCBC4); }
+.lg-doc ul { margin: 0 0 1rem; padding-left: 1.2rem; color: var(--text-soft, #CFCBC4); }
+.lg-doc li { margin: 0 0 0.55rem; }
+.lg-doc strong { color: var(--text, #EFECE6); font-weight: 600; }
+.lg-doc em { color: var(--text-faint, #9C9890); font-style: normal; }
+.lg-doc a { color: var(--accent-2, #F08A5D); }
+.lg-providers { display: grid; gap: 0.75rem; margin: 1.2rem 0 1.4rem; }
+.lg-provider {
+  margin: 0; padding: 0.95rem 1.1rem;
+  border: 1px solid var(--line, #26262A); border-radius: 6px;
+}
+.lg-provider dt { font-weight: 640; margin: 0 0 0.35rem; color: var(--text, #EFECE6); }
+.lg-provider dd {
+  margin: 0 0 0.2rem; font-size: 0.92rem; line-height: 1.55;
+  color: var(--text-soft, #CFCBC4);
+  display: grid; grid-template-columns: 5.6rem minmax(0, 1fr); gap: 0.6rem;
+}
+.lg-provider dd span {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--text-faint, #8E8A83); padding-top: 0.2rem;
+}
+
+.lg-foot {
+  max-width: 46rem; margin: 0 auto;
+  padding: 1.6rem 1.25rem 3rem;
+  display: flex; gap: 0.6rem; flex-wrap: wrap;
+  font-size: 0.85rem; color: var(--text-faint, #8E8A83);
+  border-top: 1px solid var(--line, #26262A);
+}
+.lg-foot a { color: var(--text-soft, #CFCBC4); }
+
+@media (max-width: 560px) {
+  .lg-toc ol { columns: 1; }
+  .lg-provider dd { grid-template-columns: 1fr; gap: 0.1rem; }
+}
+
+.lg-consent-copy { margin: 0 0 1.4rem; color: var(--text-soft, #CFCBC4); line-height: 1.65; }
+.lg-consent-copy a, .lg-check a { color: var(--accent-2, #F08A5D); }
+.lg-check {
+  display: flex; align-items: flex-start; gap: 0.7rem;
+  font-size: 0.92rem; line-height: 1.5; color: var(--text, #EFECE6);
+  cursor: pointer; margin: 0 0 1.3rem;
+}
+.lg-check input {
+  flex: none; width: 1.15rem; height: 1.15rem; margin: 0.12rem 0 0;
+  accent-color: var(--accent, #E36F3F); cursor: pointer;
+}
+
+@media (pointer: coarse) {
+  .lg-toc ol { line-height: 2.5; }
+  .lg-toc a { padding: 0.45rem 0; }
+  .lg-home { min-height: 44px; }
+}
+
+.lg-doc .lg-stamp {
+  display: inline-block;
+  margin: 1.4rem 0 0.4rem;
+  padding: 0.85rem 1.3rem;
+  border: 1px solid var(--line-strong, rgba(232, 227, 218, 0.16));
+  border-radius: 5px;
+  background: var(--panel, rgba(232, 227, 218, 0.03));
+  font-family: 'Archivo', system-ui, sans-serif;
+  font-size: clamp(1.15rem, 3.4vw, 1.4rem); font-weight: 620;
+  letter-spacing: -0.015em; line-height: 1;
+  color: var(--text, #EFECE6);
+}
+.lg-doc .lg-note {
+  margin: 1.8rem 0 0;
+  font-size: 0.86rem; line-height: 1.62;
+  color: var(--text-faint, #8E8A83);
+}
+.lg-doc .lg-note a { color: var(--accent-2, #F08A5D); }

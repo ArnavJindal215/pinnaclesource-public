@@ -1,0 +1,31 @@
+{
+  "origin": "https://climbpinnacle.org",
+  "pages": [
+    {
+      "path": "/",
+      "title": "Pinnacle | What If You Could Fight Python?",
+      "description": "Learn Python by writing real code instead of watching videos. Instant feedback, timed trials and boss battles against the monsters of Greek myth, right in your browser."
+    },
+    {
+      "path": "/auth",
+      "title": "Sign in or create an account · Pinnacle",
+      "description": "Sign in to Pinnacle, or create an account and start learning Python today.",
+      "heading": "Sign in to Pinnacle",
+      "body": "Sign in to pick up where you left off, or create an account and write your first line of Python."
+    },
+    {
+      "path": "/terms",
+      "title": "Terms of Use · Pinnacle",
+      "description": "The terms for using Pinnacle, an interactive way to learn how to code.",
+      "heading": "Terms of Use",
+      "body": "The agreement between you and Pinnacle: who can use it, your account, acceptable use, and the code you write."
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy Policy · Pinnacle",
+      "description": "What Pinnacle collects, why it needs it, and how to delete it. No ads, no selling your data, and no AI training on it.",
+      "heading": "Privacy Policy",
+      "body": "What Pinnacle collects, why it needs it, who helps us run the service, and how to see or delete your data."
+    }
+  ]
+}

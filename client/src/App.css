@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  width: 100%;
+  font-family: 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.App {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+@keyframes App-logo-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+:focus-visible {
+  outline: 2px solid rgba(236, 72, 153, 0.75);
+  outline-offset: 3px;
+}
+:focus:not(:focus-visible) { outline: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (max-width: 600px) {
+  .MuiIconButton-root { min-width: 44px; min-height: 44px; }
+  .MuiChip-root { max-width: 100%; }
+}
+
+.modified-line { background: rgba(94,108,255,0.06) !important; }
+.modified-line-gutter { background: #5E6CFF !important; width: 3px !important; border-radius: 1px; }
+
+:root {
+  --sb-w: 11px;
+  --sb-track: #121214;
+  --sb-thumb: #33333A;
+  --sb-thumb-hover: #4A4A52;
+  --sb-active: #E2703F;
+}
+
+* { scrollbar-width: thin; scrollbar-color: var(--sb-thumb) var(--sb-track); }
+
+*::-webkit-scrollbar { width: var(--sb-w); height: var(--sb-w); }
+*::-webkit-scrollbar-track { background: var(--sb-track); }
+*::-webkit-scrollbar-thumb {
+  border-radius: 99px;
+  border: 3px solid transparent;
+  background-clip: padding-box;
+  background-color: var(--sb-thumb);
+  transition: background-color 180ms ease;
+}
+*::-webkit-scrollbar-thumb:hover { background-color: var(--sb-thumb-hover); }
+*::-webkit-scrollbar-thumb:active { background-color: var(--sb-active); }
+*::-webkit-scrollbar-corner { background: var(--sb-track); }
+a, button, [role="button"], input, select, textarea, label, summary {
+  touch-action: manipulation;
+}
+html { -webkit-tap-highlight-color: rgba(226, 103, 63, 0.14); }

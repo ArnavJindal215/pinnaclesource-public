@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Identical geometry to src/design/Mark.tsx. Change one, change both.
+
+       A favicon needs a ground, unlike the mark: a tab strip is light in one
+       browser and dark in the next, and a bare shape vanishes into one of
+       them. The tile is the product's own stock, not a brand colour. -->
+  <rect width="32" height="32" rx="7" fill="#0B0B0C"/>
+  <g transform="translate(4.8 4.8) scale(0.7)">
+    <path d="M3 29 H29 V16.5 L3 23.5 Z M6 19.5 L29 13 V3 L6 10 Z" fill="#EFECE6"/>
+  </g>
+</svg>
